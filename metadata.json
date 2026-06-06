@@ -1,0 +1,12 @@
+{
+  "name": "Remix CBT App",
+  "description": "Computer Based Test app with dashboards, Word imports, and Supabase integration.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
